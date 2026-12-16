@@ -1,0 +1,42 @@
+{
+  "campus": "桂林理工大学南宁分校",
+  "campusSite": "空港校区",
+  "address": "广西崇左市扶绥县空港大道21号",
+  "layoutStatus": "estimated",
+  "description": "程序化校园白模。地点名称参考学校公开资料；建筑相对坐标、尺寸、道路和地形均为概念估放，须用校方总平面图或实地测量校准。",
+  "places": [
+    {"id":"gate","name":"校园正门","category":"景观","icon":"⌂","x":0,"z":158,"w":30,"d":5,"h":9,"floors":1,"kind":"gate","description":"空港校区入口意象。门楼尺寸与道路关系为示意。"},
+    {"id":"hope-eye","name":"希望之瞳","category":"景观","icon":"✧","x":0,"z":132,"w":11,"d":8,"h":13,"floors":1,"kind":"sculpture","description":"校园文化景观雕塑，模型为简化造型。"},
+    {"id":"admin","name":"行政楼","category":"教学","icon":"▤","x":-82,"z":92,"w":34,"d":22,"h":20,"floors":5,"kind":"building","description":"校园行政办公区域，建筑轮廓和相对位置为示意。"},
+    {"id":"shangshan","name":"上善楼","category":"教学","icon":"▤","x":-58,"z":44,"w":33,"d":21,"h":18,"floors":5,"kind":"building","description":"教学楼宇之一，模型体量、朝向及相对位置为估放。"},
+    {"id":"jianxing","name":"践行楼","category":"教学","icon":"▤","x":-16,"z":30,"w":34,"d":22,"h":22,"floors":6,"kind":"building","description":"教学楼宇之一，立面与楼间距待实景校准。"},
+    {"id":"cangxiu","name":"藏修楼","category":"教学","icon":"▤","x":37,"z":48,"w":34,"d":21,"h":20,"floors":5,"kind":"building","description":"教学楼宇之一，位置与外观为概念示意。"},
+    {"id":"yucheng","name":"玉成楼","category":"教学","icon":"▤","x":81,"z":22,"w":31,"d":20,"h":18,"floors":5,"kind":"building","description":"教学楼宇之一，尺寸及位置并非测绘数据。"},
+    {"id":"tanyuan","name":"探源楼","category":"教学","icon":"▤","x":-68,"z":-18,"w":34,"d":21,"h":20,"floors":5,"kind":"building","description":"教学楼宇之一，暂用规则体块表达楼层和窗带。"},
+    {"id":"wuhua","name":"物华楼","category":"教学","icon":"▤","x":-19,"z":-58,"w":35,"d":22,"h":21,"floors":5,"kind":"building","description":"教学楼宇之一，位置和朝向等待航拍校准。"},
+    {"id":"jingming","name":"景明楼","category":"教学","icon":"▤","x":43,"z":-23,"w":33,"d":20,"h":18,"floors":5,"kind":"building","description":"教学楼宇之一，模型为程序化白模。"},
+    {"id":"qizhi","name":"启智楼","category":"教学","icon":"▤","x":86,"z":-63,"w":34,"d":22,"h":21,"floors":5,"kind":"building","description":"教学楼宇之一，当前仅用于空间关系展示。"},
+    {"id":"library","name":"图书馆","category":"教学","icon":"▥","x":5,"z":-111,"w":46,"d":30,"h":25,"floors":6,"kind":"library","description":"校园图书馆，主体体量为示意，立面待照片对齐。"},
+    {"id":"training","name":"笃行楼（实训楼）","category":"教学","icon":"▤","x":95,"z":-125,"w":36,"d":25,"h":22,"floors":5,"kind":"building","description":"实训楼概念体块，细节和位置待校准。"},
+    {"id":"gym","name":"体育馆","category":"运动","icon":"▱","x":-87,"z":-135,"w":45,"d":32,"h":17,"floors":2,"kind":"gym","description":"体育活动建筑，屋顶和体量为风格化示意。"},
+    {"id":"field","name":"运动场","category":"运动","icon":"◉","x":-149,"z":-118,"w":73,"d":48,"h":1,"floors":1,"kind":"field","description":"运动场与跑道的概念占位，尺寸和位置需核实。"},
+    {"id":"junyi","name":"俊逸园","category":"生活","icon":"⌂","x":-133,"z":27,"w":27,"d":20,"h":20,"floors":6,"kind":"dorm","description":"学生宿舍组团，楼栋数量和组团范围尚未测绘。"},
+    {"id":"yiqun","name":"逸群园","category":"生活","icon":"⌂","x":-132,"z":-34,"w":29,"d":21,"h":22,"floors":6,"kind":"dorm","description":"学生宿舍组团，当前以简化宿舍楼表示。"},
+    {"id":"xuanyu","name":"轩宇楼","category":"生活","icon":"⌂","x":134,"z":77,"w":28,"d":20,"h":21,"floors":6,"kind":"dorm","description":"学生宿舍组团，布局为估放值。"},
+    {"id":"yulin","name":"玉临楼","category":"生活","icon":"⌂","x":137,"z":-5,"w":28,"d":20,"h":20,"floors":6,"kind":"dorm","description":"学生宿舍组团，模型高度和开窗仅作视觉表达。"},
+    {"id":"xiuya","name":"秀雅园","category":"生活","icon":"⌂","x":134,"z":-82,"w":31,"d":22,"h":22,"floors":6,"kind":"dorm","description":"学生宿舍组团，实际建筑形态待补全。"},
+    {"id":"feimeng-lake","name":"飞梦湖","category":"景观","icon":"◌","x":95,"z":133,"w":48,"d":28,"h":1,"floors":1,"kind":"lake","description":"校园景观水体，水岸形状和精确位置为示意。"},
+    {"id":"ting-feimeng","name":"飞梦亭","category":"景观","icon":"⌂","x":-36,"z":-87,"w":10,"d":9,"h":7,"floors":1,"kind":"pavilion","description":"校园凉亭之一，位置为估放。"},
+    {"id":"ting-qifeng","name":"起凤亭","category":"景观","icon":"⌂","x":57,"z":-86,"w":10,"d":9,"h":7,"floors":1,"kind":"pavilion","description":"校园凉亭之一，位置为估放。"},
+    {"id":"ting-tengjiao","name":"腾蛟亭","category":"景观","icon":"⌂","x":-5,"z":79,"w":10,"d":9,"h":7,"floors":1,"kind":"pavilion","description":"校园凉亭之一，位置为估放。"}
+  ],
+  "paths": [
+    [[0,170],[0,130],[0,90],[0,50],[0,10],[0,-35],[0,-85],[0,-150]],
+    [[0,60],[-65,60],[-105,60],[-125,35]],
+    [[0,20],[55,20],[95,20],[130,30]],
+    [[0,-40],[-65,-40],[-105,-40],[-130,-40]],
+    [[0,-70],[55,-70],[100,-70],[130,-80]],
+    [[0,-100],[0,-130],[-70,-135],[-120,-125]]
+  ],
+  "sourceNote": "地点名称参考学校公开信息；所有坐标、尺寸及地形均为示意值。"
+}
