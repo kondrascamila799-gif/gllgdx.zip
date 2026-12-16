@@ -1,6 +1,8 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+import campusData from '../data/campus-layout.json';
+import './style.css';
 
 const $ = s => document.querySelector(s);
 const root = $('#viewport'), loading = $('#loading');
@@ -190,13 +192,15 @@ renderer.domElement.addEventListener('pointerup',e=>{
 function resize(){const w=root.clientWidth,h=root.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h);}
 window.addEventListener('resize',resize);
 function animate(now){requestAnimationFrame(animate);if(tween){const t=Math.min(1,(now-tween.start)/tween.duration),u=t*t*(3-2*t);controls.target.lerpVectors(tween.fromTarget,tween.toTarget,u);camera.position.lerpVectors(tween.fromCamera,tween.toCamera,u);if(t>=1)tween=null;}controls.update();renderer.render(scene,camera);}
-async function start(){
+function start(){
  try{
-  const response=await fetch(new URL('../data/campus-layout.json',import.meta.url));
-  if(!response.ok)throw new Error('校园数据加载失败 HTTP '+response.status);
-  data=await response.json();placeMap=new Map(data.places.map(p=>[p.id,p]));
+  data=campusData;
+  placeMap=new Map(data.places.map(p=>[p.id,p]));
   build();renderList();resize();requestAnimationFrame(animate);
   setTimeout(()=>loading.classList.add('hidden'),700);
- }catch(error){console.error(error);loading.innerHTML='<div class="loading-mark">GU<span>ET</span></div><div>场景加载失败，请检查网络后刷新。</div>';}
+ }catch(error){
+  console.error(error);
+  loading.innerHTML='<div class="loading-mark">GU<span>ET</span></div><div>场景加载失败，请刷新页面并检查浏览器控制台。</div>';
+ }
 }
 start();
