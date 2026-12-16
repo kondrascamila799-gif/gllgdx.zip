@@ -1,2 +1,4 @@
 import { defineConfig } from 'vite';
-export default defineConfig({ base: './' });
+
+// GitHub Pages project site: https://kondrascamila799-gif.github.io/gllgdx.zip/
+export default defineConfig({ base: '/gllgdx.zip/' });
