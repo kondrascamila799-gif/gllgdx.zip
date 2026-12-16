@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b1b">
+  <meta name="description" content="桂林理工大学南宁分校空港校区三维校园概念漫游">
+  <title>桂工南宁分校 · 3D 校园漫游</title>
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+  </script>
+</head>
+<body>
+<div id="app">
+  <main id="viewport" aria-label="三维校园模型"></main>
+  <header class="topbar">
+    <div class="brand-mark">GU<span>ET</span></div>
+    <div class="brand-copy">
+      <div class="eyebrow">GUILIN UNIVERSITY OF TECHNOLOGY</div>
+      <h1>桂林理工大学南宁分校</h1>
+      <p>空港校区 · 3D CAMPUS EXPLORER</p>
+    </div>
+    <div class="topbar-right"><i class="status-dot"></i>概念模型 · 坐标待校准</div>
+  </header>
+  <aside class="panel left-panel">
+    <div class="panel-heading"><div><div class="eyebrow">CAMPUS DIRECTORY</div><h2>校园导览</h2></div><span class="count-pill" id="place-count">加载中</span></div>
+    <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="搜索教学楼、宿舍、景点…" autocomplete="off"></label>
+    <div class="filter-row" id="filters">
+      <button class="filter active" data-filter="全部">全部</button><button class="filter" data-filter="教学">教学</button><button class="filter" data-filter="生活">生活</button><button class="filter" data-filter="景观">景观</button><button class="filter" data-filter="运动">运动</button>
+    </div>
+    <div class="place-list" id="place-list"></div>
+    <div class="panel-footnote">点击地点定位模型 · 拖动旋转 · 滚轮缩放</div>
+  </aside>
+  <aside class="panel detail-panel" id="detail-panel">
+    <div class="detail-topline"><span class="eyebrow">LOCATION DETAIL</span><button id="close-detail" aria-label="关闭详情">×</button></div>
+    <div class="detail-category" id="detail-category">校园地标</div>
+    <h2 id="detail-title">欢迎来到桂工</h2>
+    <p id="detail-description">选择左侧地点，查看校园建筑与景观。</p>
+    <div class="detail-meta"><div><span>模型状态</span><strong id="detail-status">示意布局</strong></div><div><span>校区</span><strong>空港校区</strong></div></div>
+    <button class="locate-button" id="locate-button">在 3D 场景中定位 ↗</button>
+  </aside>
+  <div class="scene-controls">
+    <button id="home-view" title="回到全景">⌂ <span>全景</span></button>
+    <button id="toggle-labels" class="control-active" title="显示或隐藏标签">◉ <span>标签</span></button>
+    <button id="toggle-trees" class="control-active" title="显示或隐藏绿化">♣ <span>绿化</span></button>
+    <button id="tour-button" title="校园自动导览">▷ <span>校园漫游</span></button>
+    <button id="export-button" title="导出 GLB 模型">↓ <span>导出 GLB</span></button>
+  </div>
+  <div class="compass"><div class="compass-n">N</div><div class="compass-needle"></div><div class="compass-ring"></div></div>
+  <div class="bottom-note"><span class="legend-swatch"></span>程序化校园白模 / 建筑位置与地形为示意值</div>
+  <div class="loading" id="loading"><div class="loading-mark">GU<span>ET</span></div><div>正在构建校园场景…</div><div class="loading-track"><i></i></div></div>
+  <div class="toast" id="toast"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
