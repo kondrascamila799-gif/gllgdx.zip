@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  build-and-deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -23,14 +23,23 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Enable and configure GitHub Pages
-        uses: actions/configure-pages@v5
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          enablement: true
+          node-version: 22
+      - name: Install dependencies
+        run: npm install
+      - name: Validate source and build website
+        run: |
+          node --check src/main.js
+          node -e "JSON.parse(require('fs').readFileSync('data/campus-layout.json', 'utf8'))"
+          npm run build
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
       - name: Upload website files
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: ./dist
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
